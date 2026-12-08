@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 13:30",
+  "generated": "2026-12-08 13:30",
   "trades": [
     {
       "short_strike": 723.0,
@@ -3585,20 +3585,65 @@
       "date": "2026-12-07",
       "time": "09:30:28",
       "result": "PROFIT"
+    },
+    {
+      "short_strike": 715.0,
+      "long_strike": 714.0,
+      "delta": 0.113,
+      "credit": 0.06,
+      "contracts": 2,
+      "pnl": 8.0,
+      "buying_power": 1054.35,
+      "hold_min": 31.3,
+      "direction": "put",
+      "vix": 22.67,
+      "date": "2026-12-08",
+      "time": "11:29:44",
+      "result": "PROFIT"
+    },
+    {
+      "short_strike": 719.0,
+      "long_strike": 718.0,
+      "delta": 0.105,
+      "credit": 0.07,
+      "contracts": 2,
+      "pnl": -74.0,
+      "buying_power": 1046.54,
+      "hold_min": 75.0,
+      "direction": "put",
+      "vix": 22.67,
+      "date": "2026-12-08",
+      "time": "09:51:25",
+      "result": "STOP"
+    },
+    {
+      "short_strike": 718.0,
+      "long_strike": 717.0,
+      "delta": 0.117,
+      "credit": 0.06,
+      "contracts": 2,
+      "pnl": 10.0,
+      "buying_power": 1062.16,
+      "hold_min": 61.1,
+      "direction": "put",
+      "vix": 22.67,
+      "date": "2026-12-08",
+      "time": "12:01:17",
+      "result": "PROFIT"
     }
   ],
   "summary": {
-    "total_pnl": -881.0,
-    "win_rate": 83.9,
-    "total_trades": 217,
-    "wins": 182,
-    "losses": 32,
+    "total_pnl": -937.0,
+    "win_rate": 83.6,
+    "total_trades": 220,
+    "wins": 184,
+    "losses": 33,
     "skips": 22,
-    "avg_hold_min": 108.3,
-    "current_bp": 1094.91,
+    "avg_hold_min": 107.6,
+    "current_bp": 1062.16,
     "starting_balance": 1525.08,
     "start_date": "2026-06-23",
-    "real_balance": 1094.91,
+    "real_balance": 1062.16,
     "net_deposits": 0.0
   },
   "balance_history": [
@@ -4185,6 +4230,11 @@
     {
       "date": "2026-12-07",
       "balance": 1094.91,
+      "net_deposits": 0.0
+    },
+    {
+      "date": "2026-12-08",
+      "balance": 1062.16,
       "net_deposits": 0.0
     }
   ]
