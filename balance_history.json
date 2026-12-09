@@ -588,5 +588,10 @@
     "date": "2026-12-08",
     "balance": 1062.16,
     "net_deposits": 0.0
+  },
+  {
+    "date": "2026-12-09",
+    "balance": 1062.16,
+    "net_deposits": 0.0
   }
 ]
