@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 13:30",
+  "generated": "2026-12-17 13:30",
   "trades": [
     {
       "short_strike": 723.0,
@@ -3900,20 +3900,50 @@
       "date": "2026-12-16",
       "time": "14:20:33",
       "result": "PROFIT"
+    },
+    {
+      "short_strike": 698.0,
+      "long_strike": 697.0,
+      "delta": 0.113,
+      "credit": 0.06,
+      "contracts": 2,
+      "pnl": 6.0,
+      "buying_power": 941.92,
+      "hold_min": 20.4,
+      "direction": "put",
+      "vix": 22.08,
+      "date": "2026-12-17",
+      "time": "09:35:15",
+      "result": "PROFIT"
+    },
+    {
+      "short_strike": 718.0,
+      "long_strike": 719.0,
+      "delta": 0.105,
+      "credit": 0.06,
+      "contracts": 2,
+      "pnl": -76.0,
+      "buying_power": 881.73,
+      "hold_min": 196.3,
+      "direction": "call",
+      "vix": 22.08,
+      "date": "2026-12-17",
+      "time": "10:08:04",
+      "result": "STOP"
     }
   ],
   "summary": {
-    "total_pnl": -1123.0,
-    "win_rate": 83.1,
-    "total_trades": 237,
-    "wins": 197,
-    "losses": 37,
+    "total_pnl": -1193.0,
+    "win_rate": 82.8,
+    "total_trades": 239,
+    "wins": 198,
+    "losses": 38,
     "skips": 23,
     "avg_hold_min": 106.4,
-    "current_bp": 934.11,
+    "current_bp": 881.73,
     "starting_balance": 1525.08,
     "start_date": "2026-06-23",
-    "real_balance": 934.11,
+    "real_balance": 881.73,
     "net_deposits": 0.0
   },
   "balance_history": [
@@ -4535,6 +4565,11 @@
     {
       "date": "2026-12-16",
       "balance": 934.11,
+      "net_deposits": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "balance": 881.73,
       "net_deposits": 0.0
     }
   ]
