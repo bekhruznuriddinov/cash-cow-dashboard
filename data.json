@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 13:30",
+  "generated": "2026-12-29 13:30",
   "trades": [
     {
       "short_strike": 723.0,
@@ -4170,6 +4170,21 @@
       "date": "2026-12-28",
       "time": "10:12:41",
       "result": "PROFIT"
+    },
+    {
+      "short_strike": 0.0,
+      "long_strike": 0.0,
+      "delta": 0.0,
+      "credit": 0.04,
+      "contracts": 0,
+      "pnl": 0.0,
+      "buying_power": 902.93,
+      "hold_min": 0.0,
+      "direction": "put",
+      "vix": 15.7,
+      "date": "2026-12-29",
+      "time": "15:00:08",
+      "result": "SKIP"
     }
   ],
   "summary": {
@@ -4178,7 +4193,7 @@
     "total_trades": 253,
     "wins": 210,
     "losses": 39,
-    "skips": 25,
+    "skips": 26,
     "avg_hold_min": 103.2,
     "current_bp": 902.93,
     "starting_balance": 1525.08,
@@ -4844,6 +4859,11 @@
     },
     {
       "date": "2026-12-28",
+      "balance": 902.93,
+      "net_deposits": 0.0
+    },
+    {
+      "date": "2026-12-29",
       "balance": 902.93,
       "net_deposits": 0.0
     }
