@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 13:30",
+  "generated": "2026-12-31 13:38",
   "trades": [
     {
       "short_strike": 723.0,
@@ -4884,6 +4884,11 @@
     },
     {
       "date": "2026-12-30",
+      "balance": 902.93,
+      "net_deposits": 0.0
+    },
+    {
+      "date": "2026-12-31",
       "balance": 902.93,
       "net_deposits": 0.0
     }
